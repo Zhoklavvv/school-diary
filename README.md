@@ -9,7 +9,7 @@
 | Android | `SchoolDiary-android.apk` — 55,6 МБ | [Скачать](https://github.com/Zhoklavvv/school-diary/releases/latest/download/SchoolDiary-android.apk) |
 | iOS | `SchoolDiary-ios-unsigned.ipa` — 7,9 МБ | [Скачать](https://github.com/Zhoklavvv/school-diary/releases/latest/download/SchoolDiary-ios-unsigned.ipa) |
 
-Все релизы: [github.com/Zhoklavvv/school-diary/releases](https://github.com/Zhoklavvv/school-diary/releases/latest)
+Все релизы: [github.com/Zhoklavvv/school-diary/releases](https://github.com/Zhoklavvv/school-diary/releases)
 
 Ссылки «latest/download» всегда отдают файл из последнего релиза.
 
